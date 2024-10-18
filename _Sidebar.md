@@ -1,10 +1,10 @@
 # **AetherNet DHCP Project Wiki**
 
 ## **Home**  
-- :house: **[Overview](../wiki/Home#overview)**  
-- :rocket: **[Quick Links](../wiki/Home#quick-links)**  
-- :wrench: **[How to Use](../wiki/Home#how-to-use)**  
-- :pushpin: **[Additional Resources](../wiki/Home#additional-resources)**  
+- :house: **[Vision General](../wiki/Home#overview)**  
+- :rocket: **[Enlaces Rapidos](../wiki/Home#quick-links)**  
+- :wrench: **[Como Usar](../wiki/Home#how-to-use)**  
+- :pushpin: **[Recursos Adicionales](../wiki/Home#additional-resources)**  
 
 ---
 
@@ -22,6 +22,6 @@
 ---
 
 ## **Video**  
-- :film_projector: **[AetherNet DHCP Video Explanation](../wiki/Video)**  
+- :film_projector: **[Video Explicativo de AetherNet DHCP](../wiki/Video)**  
 
 ---
