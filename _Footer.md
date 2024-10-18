@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  :link: <a href="https://github.com/AetherNet-DHCP">GitHub Repository</a> | :books: <a href="#/wiki">Project Wiki</a>  
+  :link: <a href="https://github.com/osozzz/AetherNet-DHCP">GitHub Repository</a> | :books: <a href="#/wiki">Project Wiki</a>  
 </p>
 
 <p align="center">
