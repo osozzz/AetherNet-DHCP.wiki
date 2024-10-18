@@ -42,9 +42,16 @@ Puedes ver el video completo en el siguiente enlace:
 
 ---
 
+### 📊 Diapositiva utilizada en el video
+
+En el siguiente enlace puedes acceder a la diapositiva utilizada durante la presentación:  
+[Ver Diapositiva en Canva](LINK_A_CANVA)
+
+---
+
 ## 🙏 **Gracias por Ver el Video**
 
-Gracias por tomarte el tiempo de explorar el proyecto **AetherNet DHCP** y ver el video explicativo. Si tienes alguna **pregunta** o **sugerencia**, no dudes en contactarme.
+Gracias por tomarte el tiempo de explorar el proyecto **AetherNet DHCP** y ver el video explicativo. Si tienes alguna **pregunta** o **sugerencia**, no dudes en contactarnos.
 
 📧 **Email:** [dannamendozaburgos@gmail.com](mailto:dannamendozaburgos@gmail.com)  
 
