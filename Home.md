@@ -18,8 +18,8 @@ This project covers the implementation of:
 
 ## 🚀 **Quick Links**
 
-1. [Backlog](./Backlog) - View the complete list of project tasks and their status.
-2. [Repository](https://github.com/yourusername/aethernet-dhcp) - Access the project code and contribute.
+1. [Backlog](https://github.com/users/osozzz/projects/5) - View the complete list of project tasks and their status.
+2. [Repository](https://github.com/osozzz/AetherNet-DHCP) - Access the project code and contribute.
 3. [Deliverable](./Deliverable) - View the final project submission and deliverables.
 
 ---
