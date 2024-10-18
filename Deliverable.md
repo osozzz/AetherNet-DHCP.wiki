@@ -1,6 +1,6 @@
-# AetherNet DHCP Project Wiki
+# Wiki del Proyecto AetherNet DHCP
 
-Welcome to the AetherNet DHCP Project! This wiki serves as a comprehensive guide to understanding the design, development, and functionality of the AetherNet DHCP server and client. Below are the various sections of the project documentation.
+¡Bienvenido al Proyecto AetherNet DHCP! Esta wiki sirve como una guía integral para entender el diseño, desarrollo y funcionalidad del servidor y cliente DHCP de AetherNet. A continuación, se presentan las diferentes secciones de la documentación del proyecto.
 
 ---
 
