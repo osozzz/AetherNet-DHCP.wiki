@@ -22,7 +22,7 @@ Este proyecto cubre la implementación de:
 2. [Repositorio](https://github.com/osozzz/AetherNet-DHCP) - Accede al código del proyecto y contribuye.
 3. [Entregable](./Deliverable) - Ver la entrega final del proyecto y sus componentes.
 4. [Video](./Video) - Ver el video explicativo.
-5. [Instalaciom](./Instalacion) - Accede a la informacion sobre como clonar y compilar el codigo del repositorio.
+5. [Instalacion](./Instalacion) - Accede a la informacion sobre como clonar y compilar el codigo del repositorio.
 
 ---
 
