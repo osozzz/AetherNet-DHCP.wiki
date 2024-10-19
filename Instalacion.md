@@ -14,7 +14,7 @@ Antes de comenzar con la instalación, asegúrate de tener lo siguiente:
 Primero, clona el repositorio del proyecto desde GitHub:
 
 ```bash
-git clone https://github.com/tu_usuario/AetherNet-DHCP.git
+git clone https://github.com/osozzz/AetherNet-DHCP.wiki.git
 ```
 
 ### **2. Compilar el Proyecto** ⚙️
