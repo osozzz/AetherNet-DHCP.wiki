@@ -45,7 +45,7 @@ Puedes ver el video completo en el siguiente enlace:
 ### 📊 Diapositiva utilizada en el video
 
 En el siguiente enlace puedes acceder a la diapositiva utilizada durante la presentación:  
-[Ver Diapositiva en Canva](LINK_A_CANVA)
+[Ver Diapositiva en Canva](https://www.canva.com/design/DAGT6g2CUis/WqABDbppM_lQwyhjCSwg5Q/edit?utm_content=DAGT6g2CUis&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ---
 
