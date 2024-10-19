@@ -40,6 +40,6 @@ Para comenzar con el proyecto AetherNet DHCP, puedes:
 
 - [Guía de Beej para Programación en Redes](https://beej.us/guide/bgnet/)
 - [RFC 2131: Protocolo de Configuración Dinámica de Host (DHCP)](https://datatracker.ietf.org/doc/html/rfc2131)
-- [GeeksForGeeks: Programación en Redes en C](https://www.geeksforgeeks.org/network-programming-cc/)
+- [GeeksForGeeks: Programación en Redes en C](https://www.geeksforgeeks.org/tcp-server-client-implementation-in-c/)
 
 Siéntete libre de explorar la wiki para obtener información más detallada y seguir el proceso de desarrollo. ¡Feliz codificación! 💻🎉
