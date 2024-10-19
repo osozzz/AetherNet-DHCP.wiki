@@ -27,6 +27,6 @@
 ---
 
 ## **Instalación**  
-- :⚙️: **[Instalación](../wiki/Instalacion)**
+- ⚙️ **[Instalación](../wiki/Instalacion)**
 
 ---
