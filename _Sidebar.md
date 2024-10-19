@@ -25,3 +25,8 @@
 - :film_projector: **[Video Explicativo de AetherNet DHCP](../wiki/Video)**  
 
 ---
+
+## **Instalación**  
+- :⚙️: **[Instalación](../wiki/Instalacion)**
+
+---
