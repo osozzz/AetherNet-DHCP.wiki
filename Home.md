@@ -21,6 +21,8 @@ Este proyecto cubre la implementación de:
 1. [Backlog](https://github.com/users/osozzz/projects/5) - Ver la lista completa de tareas del proyecto y su estado.
 2. [Repositorio](https://github.com/osozzz/AetherNet-DHCP) - Accede al código del proyecto y contribuye.
 3. [Entregable](./Deliverable) - Ver la entrega final del proyecto y sus componentes.
+4. [Video](./Video) - Ver el video explicativo.
+5. [Instalaciom](./Instalacion) - Accede a la informacion sobre como clonar y compilar el codigo del repositorio.
 
 ---
 
