@@ -1,6 +1,6 @@
-## **Instalación**
+## **🚀 Instalación**
 
-### **Requisitos Previos**
+### **Requisitos Previos** 🛠️
 
 Antes de comenzar con la instalación, asegúrate de tener lo siguiente:
 
@@ -9,7 +9,7 @@ Antes de comenzar con la instalación, asegúrate de tener lo siguiente:
 - **Make**: Se usa un archivo Makefile para facilitar la compilación.
 - **Permisos de Root**: Algunos comandos como la asignación de IPs pueden necesitar permisos de administrador.
 
-### **1. Clonar el Repositorio**
+### **1. Clonar el Repositorio** 📥
 
 Primero, clona el repositorio del proyecto desde GitHub:
 
@@ -17,11 +17,11 @@ Primero, clona el repositorio del proyecto desde GitHub:
 git clone https://github.com/tu_usuario/AetherNet-DHCP.git
 ```
 
-### **2. Compilar el Proyecto**
+### **2. Compilar el Proyecto** ⚙️
 
 Cada componente del proyecto tiene su propio directorio. A continuación se muestran los pasos para compilar cada uno:
 
-#### **Compilar el Servidor DHCP**
+#### **💻 Compilar el Servidor DHCP**
 
 1. Entra en el directorio del servidor con el siguiente comando:
 
@@ -40,7 +40,7 @@ Cada componente del proyecto tiene su propio directorio. A continuación se mues
    sudo ./dhcp_server
    ```
 
-#### **Compilar el Cliente DHCP**
+#### **🖥️ Compilar el Cliente DHCP**
 
 1. Entra en el directorio del cliente con el siguiente comando:
 
@@ -59,7 +59,7 @@ Cada componente del proyecto tiene su propio directorio. A continuación se mues
    sudo ./dhcp_client
    ```
 
-#### **Compilar el Relay DHCP**
+#### **🔄 Compilar el Relay DHCP**
 
 1. Entra en el directorio del relay con el siguiente comando:
 
@@ -78,7 +78,7 @@ Cada componente del proyecto tiene su propio directorio. A continuación se mues
    sudo ./dhcp_relay
    ```
 
-#### **Compilar los Tests**
+#### **🧪 Compilar los Tests**
 
 1. Entra en el directorio de los tests con el siguiente comando:
 
@@ -97,12 +97,12 @@ Cada componente del proyecto tiene su propio directorio. A continuación se mues
    sudo ./dhcp_tests
    ```
 
-## **Consideraciones Adicionales**
+## **💡 Consideraciones Adicionales**
 
-- **Permisos de Superusuario:** Para ejecutar algunos componentes, como el servidor y el relay, es posible que necesites permisos de superusuario (`sudo`), ya que estos componentes requieren acceso a puertos restringidos (por debajo de 1024).
+- **⚠️ Permisos de Superusuario:** Para ejecutar algunos componentes, como el servidor y el relay, es posible que necesites permisos de superusuario (`sudo`), ya que estos componentes requieren acceso a puertos restringidos (por debajo de 1024).
 
-- **Entorno de Red:** Asegúrate de que la red en la que estés probando tenga las configuraciones adecuadas para evitar interferencias con otros servidores DHCP en la misma red.
+- **🌐 Entorno de Red:** Asegúrate de que la red en la que estés probando tenga las configuraciones adecuadas para evitar interferencias con otros servidores DHCP en la misma red.
 
-## **Conclusión**
+## **🏁 Conclusión**
 
 Siguiendo estos pasos, deberías poder compilar y ejecutar con éxito tanto el servidor como el cliente DHCP, junto con el relay y los tests.
