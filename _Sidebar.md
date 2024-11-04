@@ -17,7 +17,7 @@
   - :checkered_flag: **[Aspectos Logrados](../wiki/Deliverable#aspectos-logrados)**  
   - :x: **[Aspectos No logrados](../wiki/Deliverable#aspectos-no-logrados)**  
 - 🐋 **[Docker](../wiki/Deliverable#Docker)**
-- 🐋 **[AWS Academy](../wiki/Deliverable#AWS)**
+- ☁️ **[AWS Academy](../wiki/Deliverable#AWS)**
 - :chart_with_upwards_trend: **[Conclusiones](../wiki/Deliverable#conclusiones)**  
 - :link: **[Referencias](../wiki/Deliverable#referencias)**  
 
