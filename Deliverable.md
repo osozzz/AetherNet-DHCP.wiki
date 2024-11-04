@@ -50,6 +50,50 @@ El cliente realiza las siguientes funciones:
 
 ---
 
+## **Docker**
+
+Imagenes de las pruebas en Docker:
+
+![Imagen de WhatsApp 2024-11-03 a las 14 49 01_94d8ec24](https://github.com/user-attachments/assets/e6c7c905-ef4c-4648-9a86-b96c310b6f71)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 49 44_b4ac4b2c](https://github.com/user-attachments/assets/65c0e387-344a-471f-95a9-89ce4660701c)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 53 20_76dc0c61](https://github.com/user-attachments/assets/f20406b3-1954-4918-9f6c-5d18df112c76)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 53 33_a8f4a803](https://github.com/user-attachments/assets/ba3d98ca-dc8a-4be4-9296-ec7039fcf0d0)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 53 45_68503ba7](https://github.com/user-attachments/assets/802ae3c8-0558-4de8-87b5-5a16aa464684)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 53 59_41602c6c](https://github.com/user-attachments/assets/3090aa18-2c4f-4dfe-9416-8808226b5b15)
+
+
+---
+## **AWS Academy**
+
+Imagenes del despliegue de AWS Academy:
+
+![Imagen de WhatsApp 2024-11-03 a las 14 46 39_b379d07b](https://github.com/user-attachments/assets/b3b78900-4b42-4e5b-b806-c76755388a5e)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 45 52_30a394b8](https://github.com/user-attachments/assets/68b7a6c6-0aa5-491c-843e-6a95631ed95d)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 45 44_99a64cd5](https://github.com/user-attachments/assets/d546bf20-3589-4730-86be-f9ecfc2ea874)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 43 53_26f70c49](https://github.com/user-attachments/assets/1fb364ae-0a1e-4543-9314-d01fdc425eef)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 40 43_8d8e0bb5](https://github.com/user-attachments/assets/be0aa98e-6176-44a5-9655-cabf15e9abde)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 40 45_66549fd7](https://github.com/user-attachments/assets/02197e73-1a5a-4ee8-9312-e6bc54cf90a3)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 41 22_239d5748](https://github.com/user-attachments/assets/f5458ed6-78ed-4d10-96cf-ed3083aee630)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 42 04_ea042d18](https://github.com/user-attachments/assets/fcde891e-5f47-47e4-b26a-8236d04e7a09)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 42 28_38241373](https://github.com/user-attachments/assets/d97e1373-d688-4b12-9053-4a5e68204f7f)
+
+![Imagen de WhatsApp 2024-11-03 a las 14 42 48_9a00489b](https://github.com/user-attachments/assets/d531aa20-b34b-4c93-b5b1-c56ec4640673)
+
+---
+
 ## 📚 **Conclusiones**
 
 El proyecto AetherNet DHCP demuestra la implementación de un servidor DHCP capaz de gestionar múltiples clientes de manera concurrente, asignando direcciones IP eficientemente y manejando los tiempos de arrendamiento. La funcionalidad de detección de conflictos asegura que no se asignen direcciones duplicadas, mejorando la robustez del sistema. Aunque el proyecto cumple con los requisitos básicos, hay margen para mejoras en términos de optimización y escalabilidad.
