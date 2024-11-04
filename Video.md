@@ -38,7 +38,7 @@ El video incluye una guía paso a paso de cómo compilar y ejecutar el proyecto,
 
 Puedes ver el video completo en el siguiente enlace:
 
-[![Ver Video](https://img.shields.io/badge/Watch-Video-blue?style=for-the-badge&logo=youtube)](https://youtu.be/Ft7Orur43SI)
+[![Ver Video](https://img.shields.io/badge/Watch-Video-blue?style=for-the-badge&logo=youtube)](https://youtu.be/3Mh82fHy9X4)
 
 ---
 
