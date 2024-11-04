@@ -50,7 +50,7 @@ El cliente realiza las siguientes funciones:
 
 ---
 
-## **Docker**
+##  🐋 **Docker**
 
 Imagenes de las pruebas en Docker:
 
@@ -68,7 +68,7 @@ Imagenes de las pruebas en Docker:
 
 
 ---
-## **AWS Academy**
+##  ☁️ **AWS Academy**
 
 Imagenes del despliegue de AWS Academy:
 
